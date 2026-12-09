@@ -64,10 +64,10 @@ class RepoMetadata
      * @param BoomManager $manager
      * @param string $read
      * @param string $write
-     * @param string $key
-     * @param string $aliasRead
-     * @param string $aliasWrite
-     * @param string $aliasSearch
+     * @param string|null $key
+     * @param string|null $aliasRead
+     * @param string|null $aliasWrite
+     * @param string|null $aliasSearch
      * @param array $columns
      */
     public function __construct(
@@ -76,10 +76,10 @@ class RepoMetadata
         BoomManager $manager,
         string $read,
         string $write,
-        ?string $key = null,
-        ?string $aliasRead = null,
-        ?string $aliasWrite = null,
-        ?string $aliasSearch = null,
+        ?string $key,
+        ?string $aliasRead,
+        ?string $aliasWrite,
+        ?string $aliasSearch,
         array $columns
     ) {
         $this->entityName = $entityName;

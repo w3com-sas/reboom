@@ -405,8 +405,6 @@ class SLInspector implements InspectorInterface
 
                                 try {
                                     $choice = constant("$enumClassName::$const");
-                                } catch (\ErrorException $e) {
-                                    $choice = '';
                                 } catch (\Throwable $e) {
                                     $choice = '';
                                 }
